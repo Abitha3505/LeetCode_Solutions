@@ -69,6 +69,7 @@
 | [0020-valid-parentheses](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0459-repeated-substring-pattern](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0459-repeated-substring-pattern) |
 | [0504-base-7](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0504-base-7) |
 ## Trie
 |  |
@@ -248,4 +249,16 @@
 | [1193-monthly-transactions-i](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1193-monthly-transactions-i) |
 | [1280-students-and-examinations](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1280-students-and-examinations) |
 | [1341-movie-rating](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1341-movie-rating) |
+## String Matching
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0459-repeated-substring-pattern) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
