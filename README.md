@@ -71,6 +71,7 @@
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0459-repeated-substring-pattern](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0459-repeated-substring-pattern) |
 | [0504-base-7](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0504-base-7) |
+| [0796-rotate-string](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0796-rotate-string) |
 ## Trie
 |  |
 | ------- |
@@ -253,6 +254,7 @@
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0459-repeated-substring-pattern) |
+| [0796-rotate-string](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0796-rotate-string) |
 ## Z Algorithm
 |  |
 | ------- |
