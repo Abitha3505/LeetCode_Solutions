@@ -16,6 +16,7 @@
 | [0941-valid-mountain-array](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0941-valid-mountain-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [1590-make-sum-divisible-by-p](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1590-make-sum-divisible-by-p) |
 | [1732-find-the-highest-altitude](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1732-find-the-highest-altitude) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3024-type-of-triangle](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/3024-type-of-triangle) |
@@ -31,6 +32,7 @@
 | [0141-linked-list-cycle](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0160-intersection-of-two-linked-lists) |
+| [1590-make-sum-divisible-by-p](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1590-make-sum-divisible-by-p) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Math
 |  |
@@ -193,6 +195,7 @@
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [1590-make-sum-divisible-by-p](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1590-make-sum-divisible-by-p) |
 | [1732-find-the-highest-altitude](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1732-find-the-highest-altitude) |
 ## Linked List
 |  |
