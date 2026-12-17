@@ -14,6 +14,7 @@
 | [0162-find-peak-element](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0162-find-peak-element) |
 | [0896-monotonic-array](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0896-monotonic-array) |
 | [0941-valid-mountain-array](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0941-valid-mountain-array) |
+| [1200-minimum-absolute-difference](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1200-minimum-absolute-difference) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1590-make-sum-divisible-by-p](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1590-make-sum-divisible-by-p) |
@@ -105,6 +106,7 @@
 | ------- |
 | [0015-3sum](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0015-3sum) |
 | [0148-sort-list](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0148-sort-list) |
+| [1200-minimum-absolute-difference](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1200-minimum-absolute-difference) |
 | [3024-type-of-triangle](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/3024-type-of-triangle) |
 ## Sliding Window
 |  |
