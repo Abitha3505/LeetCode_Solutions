@@ -20,6 +20,7 @@
 | [1590-make-sum-divisible-by-p](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1590-make-sum-divisible-by-p) |
 | [1664-ways-to-make-a-fair-array](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1664-ways-to-make-a-fair-array) |
 | [1732-find-the-highest-altitude](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1732-find-the-highest-altitude) |
+| [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3024-type-of-triangle](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/3024-type-of-triangle) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -107,6 +108,7 @@
 | [0015-3sum](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0015-3sum) |
 | [0148-sort-list](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/0148-sort-list) |
 | [1200-minimum-absolute-difference](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1200-minimum-absolute-difference) |
+| [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
 | [3024-type-of-triangle](https://github.com/Abitha3505/LeetCode_Solutions/tree/master/3024-type-of-triangle) |
 ## Sliding Window
 |  |
